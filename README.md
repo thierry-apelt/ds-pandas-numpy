@@ -8,19 +8,14 @@
 
 In this Repository you can find Jupyter Notebooks that you should work on together as **Pair-Programmers**.
 
-Please make sure you have **forked** the repo and set up a new virtual environment.
+Please make sure you have **forked** the repo, clone it on your computer, and  then set up a new virtual environment.
 
-For this purpose you use following commands:
 
 ## Set up your Environment
 
-Please make sure you have forked the repo and set up a new virtual environment. For this purpose you can use the following commands:
-
 The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute Pandas and Numpy. 
 
-
 ### **`macOS`** type the following commands : 
-
 
 - Install the virtual environment and the required packages by following commands:
 
