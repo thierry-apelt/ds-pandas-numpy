@@ -1,3 +1,4 @@
+[![Shipping files](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml)
 # Intro to Pandas and Numpy
 
 
