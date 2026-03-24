@@ -1,86 +1,97 @@
-[![Shipping files](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml)
-# Intro to Pandas and Numpy
+# Introduction to Pandas and Numpy
 
+---------------------------
 
 ![Pandas](./images/pandas_photo.jpg)
 <span>Photo by <a href="https://unsplash.com/@pbernardon?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Pascal Bernardon</a> on <a href="https://unsplash.com/s/photos/panda?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></span>
 
+In this Repository you will find Jupyter Notebooks that you should work through as **Pair-Programmers**.
+
+## At the end of this Repo you should:
+
+- Understand why Pandas and Numpy are valuable tools for Data Scientists
+
+- Be familiar to handle data in Pandas DataFrames and Numpy-Arrays
+
+- Know how to combine datasets
+
+- Be able to do some EDA on a new dataset
+
+- Know how to plot some basic plots for better data understanding
 
 
-In this Repository you can find Jupyter Notebooks that you should work on together as **Pair-Programmers**.
+## This Repo covers:
 
-Please make sure you have **forked** the repo, clone it on your computer, and  then set up a new virtual environment.
+### 1. Pandas
 
+- [Introduction to Pandas](./1_Pandas/01_Introduction_to_Pandas.ipynb)
 
-## Set up your Environment
+- [Practice Pandas: Functionalities](./1_Pandas/02_Pandas_Practice_Functionalities.ipynb)
+
+- [Introduction to Visualization](./1_Pandas/03_Introduction_to_Visualization.ipynb)
+
+- [More Pandas Practice: Functionalities and Visualizations](./1_Pandas/04_More_Pandas_Practice.ipynb)
+
+- [Even More Pandas Practice: Exploratory Data Analysis (EDA)](./1_Pandas/05_Even_More_Pandas_Practice.ipynb)
+
+### 2. Numpy
+
+- [Introduction to Numpy](./2_Numpy/01_Introduction_to_Numpy.ipynb)
+
+- [Practice Numpy: Functionalities](./2_Numpy/02_Numpy_Practice.ipynb)
+
+### 3. More Pandas
+
+- [The Last Pandas Practice](./3_More_Pandas/01_The_Last_Pandas_Practice.ipynb)
+
+- [Combining DataFrames](./3_More_Pandas/02_Combining_Dataframes.ipynb)
+
+- [Dealing with date and time data (Datetime)](./3_More_Pandas/03_Datetime.ipynb)
+
+Please make sure you create a template of this repository to your **personal** github account, clone it to your **local machine** and  then set up a the new virtual environment by following the instructions below.
+
+## Seting Up Your Virtual Environment
 
 The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute Pandas and Numpy. 
 
-### **`macOS`** type the following commands : 
+### For **`MacOS`** :
 
-- Install the virtual environment and the required packages by following commands:
+```BASH
+pyenv local 3.11.3
+python -m venv .venv
+source .venv/bin/activate
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+-------------------------------------------
 
-    ```BASH
-    pyenv local 3.11.3
-    python -m venv .venv
-    source .venv/bin/activate
-    pip install --upgrade pip
-    pip install -r requirements.txt
-    ```
-### **`WindowsOS`** type the following commands :
+### For **`WindowsOS`** : 
 
-- Install the virtual environment and the required packages by following commands.
+Open `PowerShell` CLI (as an administrator) :
 
-   For `PowerShell` CLI :
+```Bash
+pyenv local 3.11.3
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
 
-    ```PowerShell
-    pyenv local 3.11.3
-    python -m venv .venv
-    .venv\Scripts\Activate.ps1
-    python -m pip install --upgrade pip
-    pip install -r requirements.txt
-    ```
-    Or...
+Open `Git-Bash` CLI (as an administrator) :
 
-    For `Git-Bash` CLI :
-  
-    ```Bash
-    pyenv local 3.11.3
-    python -m venv .venv
-    source .venv/Scripts/activate
-    python -m pip install --upgrade pip
-    pip install -r requirements.txt
-    ```
+```Bash
+pyenv local 3.11.3
+python -m venv .venv
+source .venv/Scripts/activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+### *Note :*
 
-    **`Note:`**
-    If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
+If you encounter an error, try using the following command:
 
-    ```Bash
-    python.exe -m pip install --upgrade pip
-    ```
-    
+```Bash
+python.exe -m pip install --upgrade pip
+```
 
-
-
-At the end of this repo you should 
-- understand why Pandas and Numpy are valuable tools for Data Scientists
-- be familiar to handle data in Pandas DataFrames and Numpy-Arrays
-- know how to combine datasets
-- be able to do some EDA on a new dataset
-- know how to plot some basic plots for better data understanding
-
-This repo covers:
-
-- [Introduction to Pandas](01_pandas.ipynb)
-- [Practice Pandas functionalities](02_pandas_practice_1.ipynb)
-- [Introduction to Pandas visualization](03_pandas_visualization.ipynb)
-- [Practice Pandas functionalities and visualizations](04_pandas_practice_2.ipynb)
-- [More Pandas practice and EDA](05_pandas_practice_3.ipynb)
-- [Combining DataFrames](06_combine_dataframes.ipynb)
-- [Introduction to Numpy](07_numpy.ipynb)
-- [Practice Numpy functionalities](08_numpy_practice.ipynb)
-- [One last exercise :) ](09_pandas_practice_4.ipynb)
-- [Dealing with date and time data](10_datetime.ipynb)
-
-
-
+[![Shipping files](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml)
