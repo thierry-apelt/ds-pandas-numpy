@@ -48,50 +48,63 @@ In this Repository you will find Jupyter Notebooks that you should work through 
 
 - [Dealing with date and time data (Datetime)](./3_More_Pandas/03_Datetime.ipynb)
 
-Please make sure you create a template of this repository to your **personal** github account, clone it to your **local machine** and  then set up a the new virtual environment by following the instructions below.
+## Setup
 
-## Seting Up Your Virtual Environment
+### 1. Create the repository from the template
 
-The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute Pandas and Numpy. 
+Click **Use this template** on GitHub.
 
-### For **`MacOS`** :
+When creating the repository:
+- Set yourself as the **Owner**
+- Choose a repository name
+- Enable **Include all branches**
+- Click **Create repository**
 
-```BASH
-pyenv local 3.11.3
-python -m venv .venv
+> [!IMPORTANT]
+> If you are working in pairs or groups, only **one person** should complete this step.
+
+---
+
+### 2. Add collaborators (pairs/groups only)
+
+If working with teammates:
+
+1. Open the repository on GitHub
+2. Go to **Settings → Collaborators**
+3. Add your teammates as collaborators
+4. Share the repository link with your team
+
+---
+
+### 3. Clone and set up the repository
+
+Copy the SSH URL from the **Code** button on GitHub, then run:
+
+```bash
+git clone git@github.com:<your-username>/ds-pandas-numpy.git
+cd ds-pandas-numpy
+uv sync
+```
+
+---
+
+### 4. Activate the virtual environment
+
+#### macOS / Linux
+
+```bash
 source .venv/bin/activate
-pip install --upgrade pip
-pip install -r requirements.txt
 ```
--------------------------------------------
 
-### For **`WindowsOS`** : 
+#### Windows (PowerShell)
 
-Open `PowerShell` CLI (as an administrator) :
-
-```Bash
-pyenv local 3.11.3
-python -m venv .venv
+```powershell
 .venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-pip install -r requirements.txt
 ```
 
-Open `Git-Bash` CLI (as an administrator) :
+#### Windows (Git Bash)
 
-```Bash
-pyenv local 3.11.3
-python -m venv .venv
+```bash
 source .venv/Scripts/activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-### *Note :*
-
-If you encounter an error, try using the following command:
-
-```Bash
-python.exe -m pip install --upgrade pip
 ```
 
-[![Shipping files](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-pandas-numpy/actions/workflows/workflow-02.yml)
