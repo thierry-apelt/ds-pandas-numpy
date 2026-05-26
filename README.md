@@ -1,52 +1,35 @@
 # Introduction to Pandas and Numpy
 
----------------------------
+This repository introduces Pandas and NumPy, the two libraries that base most data work in Python.
 
-![Pandas](./images/pandas_photo.jpg)
-<span>Photo by <a href="https://unsplash.com/@pbernardon?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Pascal Bernardon</a> on <a href="https://unsplash.com/s/photos/panda?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></span>
+## Learning Objectives
 
-In this Repository you will find Jupyter Notebooks that you should work through as **Pair-Programmers**.
+By the end of this repo, you will:
 
-## At the end of this Repo you should:
+- Explain why Pandas and NumPy are foundational tools for data scientists
+- Use Pandas DataFrames and NumPy arrays to load, inspect, and transform data
+- Combine datasets with concatenation, merges, and joins
+- Perform exploratory data analysis (EDA) on a new dataset
+- Produce basic plots to surface patterns and communicate findings
+- Work with date and time data using Pandas datetime functionality
 
-- Understand why Pandas and Numpy are valuable tools for Data Scientists
+## Repository Structure
 
-- Be familiar to handle data in Pandas DataFrames and Numpy-Arrays
-
-- Know how to combine datasets
-
-- Be able to do some EDA on a new dataset
-
-- Know how to plot some basic plots for better data understanding
-
-
-## This Repo covers:
-
-### 1. Pandas
-
-- [Introduction to Pandas](./1_Pandas/01_Introduction_to_Pandas.ipynb)
-
-- [Practice Pandas: Functionalities](./1_Pandas/02_Pandas_Practice_Functionalities.ipynb)
-
-- [Introduction to Visualization](./1_Pandas/03_Introduction_to_Visualization.ipynb)
-
-- [More Pandas Practice: Functionalities and Visualizations](./1_Pandas/04_More_Pandas_Practice.ipynb)
-
-- [Even More Pandas Practice: Exploratory Data Analysis (EDA)](./1_Pandas/05_Even_More_Pandas_Practice.ipynb)
-
-### 2. Numpy
-
-- [Introduction to Numpy](./2_Numpy/01_Introduction_to_Numpy.ipynb)
-
-- [Practice Numpy: Functionalities](./2_Numpy/02_Numpy_Practice.ipynb)
-
-### 3. More Pandas
-
-- [The Last Pandas Practice](./3_More_Pandas/01_The_Last_Pandas_Practice.ipynb)
-
-- [Combining DataFrames](./3_More_Pandas/02_Combining_Dataframes.ipynb)
-
-- [Dealing with date and time data (Datetime)](./3_More_Pandas/03_Datetime.ipynb)
+| File / Folder | Description |
+|---|---|
+| [`1_Pandas/01_Introduction_to_Pandas.ipynb`](1_Pandas/01_Introduction_to_Pandas.ipynb) | First contact with `Series`, `DataFrame`, indexing, and `.loc` / `.iloc` |
+| [`1_Pandas/02_Pandas_Practice_Functionalities.ipynb`](1_Pandas/02_Pandas_Practice_Functionalities.ipynb) | Hands-on exercises on selection, filtering, and aggregation |
+| [`1_Pandas/03_Introduction_to_Visualization.ipynb`](1_Pandas/03_Introduction_to_Visualization.ipynb) | Basic plotting with Pandas and Matplotlib |
+| [`1_Pandas/04_More_Pandas_Practice.ipynb`](1_Pandas/04_More_Pandas_Practice.ipynb) | Deeper practice on transformations and visualizations |
+| [`1_Pandas/05_Even_More_Pandas_Practice.ipynb`](1_Pandas/05_Even_More_Pandas_Practice.ipynb) | An end-to-end EDA exercise on a real dataset |
+| [`2_Numpy/01_Introduction_to_Numpy.ipynb`](2_Numpy/01_Introduction_to_Numpy.ipynb) | NumPy arrays, dtypes, shapes, and vectorized operations |
+| [`2_Numpy/02_Numpy_Practice.ipynb`](2_Numpy/02_Numpy_Practice.ipynb) | Exercises on slicing, broadcasting, and reductions |
+| [`3_More_Pandas/01_Datetime.ipynb`](3_More_Pandas/01_Datetime.ipynb) | Parsing, resampling, and working with date and time data |
+| [`3_More_Pandas/02_Combining_Dataframes.ipynb`](3_More_Pandas/02_Combining_Dataframes.ipynb) | Concatenation, merges, and joins |
+| [`3_More_Pandas/The_Last_Pandas_Practice.ipynb`](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Capstone Pandas exercises bringing the topics together |
+| [`Live_session.ipynb`](Live_session.ipynb) | Notebook used during the live coding session |
+| [`data/`](data/) | CSV datasets used by the notebooks (`abalone`, `iris`, `bike_share`, `seattle-weather`, `winequality`) |
+| [`images/`](images/) | Images embedded in the notebooks |
 
 ## Setup
 
@@ -55,6 +38,7 @@ In this Repository you will find Jupyter Notebooks that you should work through 
 Click **Use this template** on GitHub.
 
 When creating the repository:
+
 - Set yourself as the **Owner**
 - Choose a repository name
 - Enable **Include all branches**
@@ -107,4 +91,3 @@ source .venv/bin/activate
 ```bash
 source .venv/Scripts/activate
 ```
-
