@@ -9,7 +9,7 @@ By the end of this repo, you will:
 - Explain why Pandas and NumPy are foundational tools for data scientists
 - Use Pandas DataFrames and NumPy arrays to load, inspect, and transform data
 - Combine datasets with concatenation, merges, and joins
-- Perform exploratory data analysis (EDA) on a new dataset
+- Perform exploratory data analysis (EDA) 
 - Produce basic plots to surface patterns and communicate findings
 - Work with date and time data using Pandas datetime functionality
 
@@ -60,7 +60,8 @@ Datetime handling, combining DataFrames, and a last practice.
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
 | [`Live_session.ipynb`](Live_session.ipynb) | Notebook used during the live coding session                                                                     |
 | [`data/`](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
-| [`images/`](images/)                       | Images embedded in the notebooks                                                                                 |
+| [`images/`](images/)                       | Images embedded in the notebooks|
+| [`solutions/`](solutions/)                   | Worked solutions to the exercises in the notebooks|
 
 ## Repository Map
 
@@ -71,6 +72,7 @@ ds-pandas-numpy/
 |-- 3_More_Pandas/      # Datetime, combining DataFrames, capstone practice
 |-- data/               # CSVs used by the notebooks
 |-- images/             # Images embedded in the notebooks
+|-- solutions/          # Worked solutions to the exercises in the notebooks
 |-- Live_session.ipynb  # Live coding session notebook
 |-- .python-version     # Python version selection (3.13)
 |-- pyproject.toml      # Project dependencies
@@ -92,7 +94,7 @@ When creating the repository:
 
 - Set yourself as the **Owner**
 - Choose a repository name
-- Enable **Include all branches**
+- Disable **Include all branches**
 - Click **Create repository**
 
 > [!IMPORTANT]
