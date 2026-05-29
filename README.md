@@ -56,8 +56,7 @@ Datetime handling, combining DataFrames, and a last practice.
 | [**Data**](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
 | [**Images**](images/)                       | Images embedded in the notebooks|
 | [**Solutions**](solutions/)                   | Worked solutions to the exercises in the notebooks|
-| [**pyproject.toml**](pyproject.toml) | Project configuration and
-  dependencies |
+| [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies |
 | [**uv.lock**](uv.lock) | Reproducible dependency lock file |
 
 ## Setup
