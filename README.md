@@ -23,11 +23,11 @@ Core Pandas: DataFrames, selection, visualization, and a first end-to-end EDA.
 
 | File                                                                                           | Description                                                                      |
 | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [`01 - Introduction To Pandas`](1_Pandas/01_Introduction_to_Pandas.ipynb)                   | First contact with `Series`, `DataFrame`, indexing, and `.loc` / `.iloc` |
-| [`02 - Pandas Practice Functionalities`](1_Pandas/02_Pandas_Practice_Functionalities.ipynb) | Hands-on exercises on selection, filtering, and aggregation                      |
-| [`03 - Introduction To Visualization`](1_Pandas/03_Introduction_to_Visualization.ipynb)     | Basic plotting with Pandas and Matplotlib                                        |
-| [`04 - More Pandas Practice`](1_Pandas/04_More_Pandas_Practice.ipynb)                       | Deeper practice on transformations and visualizations                            |
-| [`05 - Even More Pandas Practice`](1_Pandas/05_Even_More_Pandas_Practice.ipynb)             | An end-to-end EDA exercise on a real dataset                                     |
+| [**01 - Introduction To Pandas**](1_Pandas/01_Introduction_to_Pandas.ipynb)                   | First contact with `Series`, `DataFrame`, indexing, and `.loc` / `.iloc` |
+| [**02 - Pandas Practice Functionalities**](1_Pandas/02_Pandas_Practice_Functionalities.ipynb) | Hands-on exercises on selection, filtering, and aggregation                      |
+| [**03 - Introduction To Visualization**](1_Pandas/03_Introduction_to_Visualization.ipynb)     | Basic plotting with Pandas and Matplotlib                                        |
+| [**04 - More Pandas Practice**](1_Pandas/04_More_Pandas_Practice.ipynb)                       | Deeper practice on transformations and visualizations                            |
+| [**05 - Even More Pandas Practice**](1_Pandas/05_Even_More_Pandas_Practice.ipynb)             | An end-to-end EDA exercise on a real dataset                                     |
 
 ### 2 - Numpy
 
@@ -35,8 +35,8 @@ NumPy arrays and vectorized numerical operations.
 
 | File                                                                      | Description                                             |
 | ------------------------------------------------------------------------- | ------------------------------------------------------- |
-| [`01 - Introduction To Numpy`](2_Numpy/01_Introduction_to_Numpy.ipynb) | NumPy arrays, dtypes, shapes, and vectorized operations |
-| [`02 - Numpy Practice`](2_Numpy/02_Numpy_Practice.ipynb)               | Exercises on slicing, broadcasting, and reductions      |
+| [**01 - Introduction To Numpy**](2_Numpy/01_Introduction_to_Numpy.ipynb) | NumPy arrays, dtypes, shapes, and vectorized operations |
+| [**02 - Numpy Practice**](2_Numpy/02_Numpy_Practice.ipynb)               | Exercises on slicing, broadcasting, and reductions      |
 
 ### 3 - More Pandas
 
@@ -44,18 +44,21 @@ Datetime handling, combining DataFrames, and a last practice.
 
 | File                                                                            | Description                                              |
 | ------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| [`01 - Datetime`](3_More_Pandas/01_Datetime.ipynb)                           | Parsing, resampling, and working with date and time data |
-| [`02 - Combining Dataframes`](3_More_Pandas/02_Combining_Dataframes.ipynb)   | Concatenation, merges, and joins                         |
-| [`The Last Pandas Practice`](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
+| [**01 - Datetime**](3_More_Pandas/01_Datetime.ipynb)                           | Parsing, resampling, and working with date and time data |
+| [**02 - Combining Dataframes**](3_More_Pandas/02_Combining_Dataframes.ipynb)   | Concatenation, merges, and joins                         |
+| [**The Last Pandas Practice**](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
 
 ### Additional Folders and Files
 
 | File / Folder                             | Description                                                                                                      |
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| [`Live_session.ipynb`](Live_session.ipynb) | Notebook used during the live coding session                                                                     |
-| [`Data`](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
-| [`Images`](images/)                       | Images embedded in the notebooks|
-| [`Solutions`](solutions/)                   | Worked solutions to the exercises in the notebooks|
+| [**Live Session**](Live_session.ipynb) | Notebook used during the live coding session                                                                     |
+| [**Data**](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
+| [**Images**](images/)                       | Images embedded in the notebooks|
+| [**Solutions**](solutions/)                   | Worked solutions to the exercises in the notebooks|
+| [**pyproject.toml**](pyproject.toml) | Project configuration and
+  dependencies |
+| [**uv.lock**](uv.lock) | Reproducible dependency lock file |
 
 ## Setup
 
@@ -130,8 +133,8 @@ Then open a notebook and select the Python environment created by `uv sync` as t
 
 ## References & Further Reading
 
-- [10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) - the official short introduction for new pandas users
-- [pandas getting-started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) - task-focused official tutorials covering loading, selecting, plotting, and combining data
-- [NumPy quickstart](https://numpy.org/doc/stable/user/quickstart.html) - official primer on arrays, shapes, and vectorized operations
-- [Python Plotting With Matplotlib (Real Python)](https://realpython.com/python-matplotlib-guide/) - a clear, practical guide to Matplotlib's figure/axes model and its integration with pandas
-- [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas) - a free hands-on course that applies pandas to real datasets
+- [**10 Minutes To Pandas**](https://pandas.pydata.org/docs/user_guide/10min.html): Official short introduction for new pandas users.
+- [**Pandas Getting Started Tutorials**](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html): Task-focused official tutorials covering loading, selecting, plotting, and combining data.
+- [**NumPy Quickstart**](https://numpy.org/doc/stable/user/quickstart.html): Official primer on arrays, shapes, and vectorized operations.
+- [**Python Plotting With Matplotlib (Real Python)**](https://realpython.com/python-matplotlib-guide/): A clear, practical guide to Matplotlib's figure/axes model and its integration with pandas.
+- [**Kaggle Learn Pandas**](https://www.kaggle.com/learn/pandas): A free hands-on course that applies pandas to real datasets.
