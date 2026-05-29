@@ -9,7 +9,7 @@ By the end of this repository, you should be able to:
 - Explain why Pandas and NumPy are foundational tools for data scientists
 - Use Pandas DataFrames and NumPy arrays to load, inspect, and transform data
 - Combine datasets with concatenation, merges, and joins
-- Perform exploratory data analysis (EDA) 
+- Perform exploratory data analysis (EDA)
 - Produce basic plots to surface patterns and communicate findings
 - Work with date and time data using Pandas datetime functionality
 
@@ -63,7 +63,7 @@ Datetime handling, combining DataFrames, and a last practice.
 
 > [!NOTE]
 > Throughout these steps, text in angle brackets like `<repo-name>` is a
-> **placeholder**. Replace it including the `< >` brackets  with your own
+> **placeholder**. Replace it including the `< >` brackets with your own
 > value. For example, `cd <repo-name>` becomes `cd my-pandas-project`.
 
 ### 1. Create the Repository from the Template
