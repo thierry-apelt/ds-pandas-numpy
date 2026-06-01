@@ -46,7 +46,7 @@ Datetime handling, combining DataFrames, and a last practice.
 | ------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | [**01 - Datetime**](3_More_Pandas/01_Datetime.ipynb)                           | Parsing, resampling, and working with date and time data |
 | [**02 - Combining Dataframes**](3_More_Pandas/02_Combining_Dataframes.ipynb)   | Concatenation, merges, and joins                         |
-| [**The Last Pandas Practice**](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
+| [**03 - The Last Pandas Practice**](3_More_Pandas/03_The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
 
 ### Additional Folders and Files
 
