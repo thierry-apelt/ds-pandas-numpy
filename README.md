@@ -4,24 +4,18 @@ This repository introduces Pandas and NumPy, the two libraries that anchor most 
 
 ## Learning Objectives
 
-By the end of this repo, you will:
+By the end of this repository, you should be able to:
 
 - Explain why Pandas and NumPy are foundational tools for data scientists
 - Use Pandas DataFrames and NumPy arrays to load, inspect, and transform data
 - Combine datasets with concatenation, merges, and joins
-- Perform exploratory data analysis (EDA) on a new dataset
+- Perform exploratory data analysis (EDA)
 - Produce basic plots to surface patterns and communicate findings
 - Work with date and time data using Pandas datetime functionality
 
 ## Learning Path
 
-The modules build on each other in order:
-
-```mermaid
-flowchart LR
-    A[1 - Pandas] --> B[2 - Numpy]
-    B --> C[3 - More Pandas]
-```
+The modules build on each other in order.
 
 ### 1 - Pandas
 
@@ -29,11 +23,11 @@ Core Pandas: DataFrames, selection, visualization, and a first end-to-end EDA.
 
 | File                                                                                           | Description                                                                      |
 | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
-| [`01_Introduction_to_Pandas.ipynb`](1_Pandas/01_Introduction_to_Pandas.ipynb)                   | First contact with `Series`, `DataFrame`, indexing, and `.loc` / `.iloc` |
-| [`02_Pandas_Practice_Functionalities.ipynb`](1_Pandas/02_Pandas_Practice_Functionalities.ipynb) | Hands-on exercises on selection, filtering, and aggregation                      |
-| [`03_Introduction_to_Visualization.ipynb`](1_Pandas/03_Introduction_to_Visualization.ipynb)     | Basic plotting with Pandas and Matplotlib                                        |
-| [`04_More_Pandas_Practice.ipynb`](1_Pandas/04_More_Pandas_Practice.ipynb)                       | Deeper practice on transformations and visualizations                            |
-| [`05_Even_More_Pandas_Practice.ipynb`](1_Pandas/05_Even_More_Pandas_Practice.ipynb)             | An end-to-end EDA exercise on a real dataset                                     |
+| [**01 - Introduction To Pandas**](1_Pandas/01_Introduction_to_Pandas.ipynb)                   | First contact with `Series`, `DataFrame`, indexing, and `.loc` / `.iloc` |
+| [**02 - Pandas Practice Functionalities**](1_Pandas/02_Pandas_Practice_Functionalities.ipynb) | Hands-on exercises on selection, filtering, and aggregation                      |
+| [**03 - Introduction To Visualization**](1_Pandas/03_Introduction_to_Visualization.ipynb)     | Basic plotting with Pandas and Matplotlib                                        |
+| [**04 - More Pandas Practice**](1_Pandas/04_More_Pandas_Practice.ipynb)                       | Deeper practice on transformations and visualizations                            |
+| [**05 - Even More Pandas Practice**](1_Pandas/05_Even_More_Pandas_Practice.ipynb)             | An end-to-end EDA exercise on a real dataset                                     |
 
 ### 2 - Numpy
 
@@ -41,8 +35,8 @@ NumPy arrays and vectorized numerical operations.
 
 | File                                                                      | Description                                             |
 | ------------------------------------------------------------------------- | ------------------------------------------------------- |
-| [`01_Introduction_to_Numpy.ipynb`](2_Numpy/01_Introduction_to_Numpy.ipynb) | NumPy arrays, dtypes, shapes, and vectorized operations |
-| [`02_Numpy_Practice.ipynb`](2_Numpy/02_Numpy_Practice.ipynb)               | Exercises on slicing, broadcasting, and reductions      |
+| [**01 - Introduction To Numpy**](2_Numpy/01_Introduction_to_Numpy.ipynb) | NumPy arrays, dtypes, shapes, and vectorized operations |
+| [**02 - Numpy Practice**](2_Numpy/02_Numpy_Practice.ipynb)               | Exercises on slicing, broadcasting, and reductions      |
 
 ### 3 - More Pandas
 
@@ -50,41 +44,29 @@ Datetime handling, combining DataFrames, and a last practice.
 
 | File                                                                            | Description                                              |
 | ------------------------------------------------------------------------------- | -------------------------------------------------------- |
-| [`01_Datetime.ipynb`](3_More_Pandas/01_Datetime.ipynb)                           | Parsing, resampling, and working with date and time data |
-| [`02_Combining_Dataframes.ipynb`](3_More_Pandas/02_Combining_Dataframes.ipynb)   | Concatenation, merges, and joins                         |
-| [`The_Last_Pandas_Practice.ipynb`](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
+| [**01 - Datetime**](3_More_Pandas/01_Datetime.ipynb)                           | Parsing, resampling, and working with date and time data |
+| [**02 - Combining Dataframes**](3_More_Pandas/02_Combining_Dataframes.ipynb)   | Concatenation, merges, and joins                         |
+| [**The Last Pandas Practice**](3_More_Pandas/The_Last_Pandas_Practice.ipynb) | Last Pandas exercises bringing the topics together       |
 
-### Additional files and folders
+### Additional Folders and Files
 
 | File / Folder                             | Description                                                                                                      |
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |
-| [`Live_session.ipynb`](Live_session.ipynb) | Notebook used during the live coding session                                                                     |
-| [`data/`](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
-| [`images/`](images/)                       | Images embedded in the notebooks                                                                                 |
-
-## Repository Map
-
-```text
-ds-pandas-numpy/
-|-- 1_Pandas/           # DataFrames, selection, visualization, first EDA
-|-- 2_Numpy/            # Arrays and vectorized numerical operations
-|-- 3_More_Pandas/      # Datetime, combining DataFrames, capstone practice
-|-- data/               # CSVs used by the notebooks
-|-- images/             # Images embedded in the notebooks
-|-- Live_session.ipynb  # Live coding session notebook
-|-- .python-version     # Python version selection (3.13)
-|-- pyproject.toml      # Project dependencies
-|-- uv.lock             # Reproducible dependency lockfile
-```
+| [**Live Session**](Live_session.ipynb) | Notebook used during the live coding session                                                                     |
+| [**Data**](data/)                           | CSV datasets used by the notebooks (`abalone`, `bike_share`, `iris`, `seattle-weather`, `winequality`) |
+| [**Images**](images/)                       | Images embedded in the notebooks|
+| [**Solutions**](solutions/)                   | Worked solutions to the exercises in the notebooks|
+| [**pyproject.toml**](pyproject.toml) | Project configuration and dependencies |
+| [**uv.lock**](uv.lock) | Reproducible dependency lock file |
 
 ## Setup
 
 > [!NOTE]
 > Throughout these steps, text in angle brackets like `<repo-name>` is a
-> **placeholder**. Replace it including the `< >` brackets  with your own
+> **placeholder**. Replace it including the `< >` brackets with your own
 > value. For example, `cd <repo-name>` becomes `cd my-pandas-project`.
 
-### 1. Create the repository from the template
+### 1. Create the Repository from the Template
 
 Click **Use this template** on GitHub.
 
@@ -92,7 +74,7 @@ When creating the repository:
 
 - Set yourself as the **Owner**
 - Choose a repository name
-- Enable **Include all branches**
+- Disable **Include all branches**
 - Click **Create repository**
 
 > [!IMPORTANT]
@@ -100,7 +82,7 @@ When creating the repository:
 
 ---
 
-### 2. Add collaborators (pairs/groups only)
+### 2. Add Collaborators (Pairs/Groups Only)
 
 If working with teammates:
 
@@ -111,7 +93,7 @@ If working with teammates:
 
 ---
 
-### 3. Clone the repository
+### 3. Clone the Repository
 
 Copy the SSH URL from the **Code** button on GitHub, then run:
 
@@ -124,7 +106,7 @@ The copied SSH URL will look like:
 
 ---
 
-### 4. Move into the project folder and install dependencies
+### 4. Move into the Project Folder and Install Dependencies
 
 This installs all dependencies and creates a virtual environment in `.venv/`.
 
@@ -135,29 +117,7 @@ uv sync
 
 ---
 
-### 5. Activate the virtual environment
-
-#### macOS / Linux
-
-```bash
-source .venv/bin/activate
-```
-
-#### Windows (PowerShell)
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-#### Windows (Git Bash)
-
-```bash
-source .venv/Scripts/activate
-```
-
----
-
-### 6. Open the notebooks
+### 5. Open the Notebooks
 
 > [!NOTE]
 > Open VS Code from the project root so it detects the environment created by `uv sync`.
@@ -168,16 +128,12 @@ Launch VS Code in the project root:
 code .
 ```
 
-Open a notebook and select the Python environment created by `uv sync` as the kernel. Alternatively, work in the browser with JupyterLab:
+Then open a notebook and select the Python environment created by `uv sync` as the kernel.
 
-```bash
-uv run jupyter lab
-```
+## References & Further Reading
 
-## References and Further Reading
-
-- [10 minutes to pandas](https://pandas.pydata.org/docs/user_guide/10min.html) — the official short introduction for new pandas users
-- [pandas getting-started tutorials](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html) — task-focused official tutorials covering loading, selecting, plotting, and combining data
-- [NumPy quickstart](https://numpy.org/doc/stable/user/quickstart.html) — official primer on arrays, shapes, and vectorized operations
-- [Python Plotting With Matplotlib (Real Python)](https://realpython.com/python-matplotlib-guide/) — a clear, practical guide to Matplotlib's figure/axes model and its integration with pandas
-- [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas) — a free hands-on course that applies pandas to real datasets
+- [**10 Minutes To Pandas**](https://pandas.pydata.org/docs/user_guide/10min.html): Official short introduction for new pandas users.
+- [**Pandas Getting Started Tutorials**](https://pandas.pydata.org/docs/getting_started/intro_tutorials/index.html): Task-focused official tutorials covering loading, selecting, plotting, and combining data.
+- [**NumPy Quickstart**](https://numpy.org/doc/stable/user/quickstart.html): Official primer on arrays, shapes, and vectorized operations.
+- [**Python Plotting With Matplotlib (Real Python)**](https://realpython.com/python-matplotlib-guide/): A clear, practical guide to Matplotlib's figure/axes model and its integration with pandas.
+- [**Kaggle Learn Pandas**](https://www.kaggle.com/learn/pandas): A free hands-on course that applies pandas to real datasets.
